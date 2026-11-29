@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-22 12:18 UTC",
-  "total": 94,
+  "generated_at": "2026-11-29 12:58 UTC",
+  "total": 93,
   "by_category": {
-    "News": 9,
+    "News": 10,
     "Entertainment": 17,
-    "Movies": 19,
-    "Music": 15,
+    "Movies": 18,
+    "Music": 14,
     "Sports": 1,
-    "Kids": 2,
-    "Religious": 23,
+    "Kids": 1,
+    "Religious": 24,
     "Local": 3,
     "General": 5
   },
@@ -59,7 +59,7 @@
       "country": "IR"
     },
     {
-      "name": "Mihan TV",
+      "name": "Mihan TV (1080p)",
       "category": "News",
       "url": "https://iptv.mihantv.com/mihantv/playlist.m3u8",
       "source": "iptv-org-country-ir",
@@ -73,6 +73,15 @@
       "url": "https://tv.iraniancongress.com/stream/tv.m3u8",
       "source": "iptv-org-country-ir",
       "tvg_id": "NationalIranianCongressTV.us@SD",
+      "language": "",
+      "country": ""
+    },
+    {
+      "name": "Press TV (720p)",
+      "category": "News",
+      "url": "https://cloud.odysee.live/content/26bcbcc342a5b143578f27dbfaf000201f06e417/master.m3u8",
+      "source": "iptv-org-country-ir",
+      "tvg_id": "PressTV.ir@SD",
       "language": "",
       "country": ""
     },
@@ -329,15 +338,6 @@
       "country": ""
     },
     {
-      "name": "Meta Film TV",
-      "category": "Movies",
-      "url": "https://metafilmhls.wns.live/hls/stream.m3u8",
-      "source": "iptv-org-country-ir",
-      "tvg_id": "MetaFilmTV.ir@SD",
-      "language": "",
-      "country": ""
-    },
-    {
       "name": "Persiana Cinema",
       "category": "Movies",
       "url": "https://cinehls.persiana.live/hls/stream.m3u8",
@@ -545,15 +545,6 @@
       "country": ""
     },
     {
-      "name": "T2 TV",
-      "category": "Music",
-      "url": "https://t2hls.wns.live/hls/stream.m3u8",
-      "source": "iptv-org-country-ir",
-      "tvg_id": "T2TV.ir@SD",
-      "language": "",
-      "country": ""
-    },
-    {
       "name": "Persiana Fight",
       "category": "Sports",
       "url": "https://fighthls.persiana.live/hls/stream.m3u8",
@@ -568,15 +559,6 @@
       "url": "https://junhls.persiana.live/hls/stream.m3u8",
       "source": "iptv-org-country-ir",
       "tvg_id": "PersianaJunior.fr@SD",
-      "language": "",
-      "country": ""
-    },
-    {
-      "name": "Pooya TV",
-      "category": "Kids",
-      "url": "https://tgn.bozztv.com/eshgtv-dvrfl05/gin-iribpooya/tracks-v1a1/mono.m3u8",
-      "source": "iptv-org-country-ir",
-      "tvg_id": "PooyaTV.ir@SD",
       "language": "",
       "country": ""
     },
@@ -784,6 +766,15 @@
       "url": "https://nl.livekadeh.com/hls2/velayattv.m3u8",
       "source": "iptv-org-language-fas",
       "tvg_id": "VelayatTVNetwork.us@SD",
+      "language": "",
+      "country": ""
+    },
+    {
+      "name": "WiseHumanTv (1080p)",
+      "category": "Religious",
+      "url": "https://avr.host247.net/live/WiseHumanTv/playlist.m3u8",
+      "source": "iptv-org-country-ir",
+      "tvg_id": "WiseHumanTv.ir@HD",
       "language": "",
       "country": ""
     },
