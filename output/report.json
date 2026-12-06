@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-29 12:58 UTC",
-  "total": 93,
+  "generated_at": "2026-12-06 12:55 UTC",
+  "total": 94,
   "by_category": {
-    "News": 10,
-    "Entertainment": 17,
-    "Movies": 18,
-    "Music": 14,
+    "News": 9,
+    "Entertainment": 16,
+    "Movies": 19,
+    "Music": 15,
     "Sports": 1,
     "Kids": 1,
-    "Religious": 24,
+    "Religious": 25,
     "Local": 3,
     "General": 5
   },
@@ -77,15 +77,6 @@
       "country": ""
     },
     {
-      "name": "Press TV (720p)",
-      "category": "News",
-      "url": "https://cloud.odysee.live/content/26bcbcc342a5b143578f27dbfaf000201f06e417/master.m3u8",
-      "source": "iptv-org-country-ir",
-      "tvg_id": "PressTV.ir@SD",
-      "language": "",
-      "country": ""
-    },
-    {
       "name": "Press TV French",
       "category": "News",
       "url": "https://live4.presstv.ir/live/smil:presstvfr.smil/playlist.m3u8",
@@ -136,15 +127,6 @@
       "url": "https://avaserieshls.wns.live/hls/stream.m3u8",
       "source": "iptv-org-country-ir",
       "tvg_id": "AVASeries.ir@SD",
-      "language": "",
-      "country": ""
-    },
-    {
-      "name": "FX 1",
-      "category": "Entertainment",
-      "url": "https://fxtvhls.wns.live/hls/stream.m3u8",
-      "source": "iptv-org-country-ir",
-      "tvg_id": "FX1.ir@SD",
       "language": "",
       "country": ""
     },
@@ -334,6 +316,15 @@
       "url": "https://hls.maahtv.live/hls/stream.m3u8",
       "source": "iptv-org-country-ir",
       "tvg_id": "MaahTV.my@SD",
+      "language": "",
+      "country": ""
+    },
+    {
+      "name": "Meta Film TV",
+      "category": "Movies",
+      "url": "https://metafilmhls.wns.live/hls/stream.m3u8",
+      "source": "iptv-org-country-ir",
+      "tvg_id": "MetaFilmTV.ir@SD",
       "language": "",
       "country": ""
     },
@@ -545,6 +536,15 @@
       "country": ""
     },
     {
+      "name": "T2 TV",
+      "category": "Music",
+      "url": "https://t2hls.wns.live/hls/stream.m3u8",
+      "source": "iptv-org-country-ir",
+      "tvg_id": "T2TV.ir@SD",
+      "language": "",
+      "country": ""
+    },
+    {
       "name": "Persiana Fight",
       "category": "Sports",
       "url": "https://fighthls.persiana.live/hls/stream.m3u8",
@@ -730,6 +730,15 @@
       "url": "https://uni6rtmp.tulix.tv/ucur1/Payvand/playlist.m3u8",
       "source": "iptv-org-country-ir",
       "tvg_id": "PayvandTV.ir@SD",
+      "language": "",
+      "country": ""
+    },
+    {
+      "name": "Rahe Nejat TV (720p)",
+      "category": "Religious",
+      "url": "https://hls.rahenejat.live/hls/stream.m3u8",
+      "source": "iptv-org-language-fas",
+      "tvg_id": "RaheNejatTV.us@SD",
       "language": "",
       "country": ""
     },
