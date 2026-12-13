@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06 12:55 UTC",
-  "total": 94,
+  "generated_at": "2026-12-13 18:52 UTC",
+  "total": 90,
   "by_category": {
     "News": 9,
     "Entertainment": 16,
@@ -8,8 +8,8 @@
     "Music": 15,
     "Sports": 1,
     "Kids": 1,
-    "Religious": 25,
-    "Local": 3,
+    "Religious": 22,
+    "Local": 2,
     "General": 5
   },
   "channels": [
@@ -626,15 +626,6 @@
       "country": ""
     },
     {
-      "name": "Imam Hussein TV 1 (1080p)",
-      "category": "Religious",
-      "url": "http://fa.imamhossaintv.com/live/ih1.m3u8",
-      "source": "iptv-org-language-fas",
-      "tvg_id": "ImamHusseinTV1.iq@SD",
-      "language": "",
-      "country": ""
-    },
-    {
       "name": "Imam Hussein TV 2 (1080p)",
       "category": "Religious",
       "url": "http://ar.imamhossaintv.com/live/ih2.m3u8",
@@ -743,15 +734,6 @@
       "country": ""
     },
     {
-      "name": "RasoulallahTv (1080p)",
-      "category": "Religious",
-      "url": "https://avr.host247.net/live/rasoulallahtv/playlist.m3u8",
-      "source": "iptv-org-country-ir",
-      "tvg_id": "RasoulallahTv.ir@HD",
-      "language": "",
-      "country": ""
-    },
-    {
       "name": "Sat 7 Pars",
       "category": "Religious",
       "url": "https://sat7phls.wns.live/hls/stream.m3u8",
@@ -779,15 +761,6 @@
       "country": ""
     },
     {
-      "name": "WiseHumanTv (1080p)",
-      "category": "Religious",
-      "url": "https://avr.host247.net/live/WiseHumanTv/playlist.m3u8",
-      "source": "iptv-org-country-ir",
-      "tvg_id": "WiseHumanTv.ir@HD",
-      "language": "",
-      "country": ""
-    },
-    {
       "name": "Arax TV",
       "category": "Local",
       "url": "https://araxhls.wns.live/hls/stream.m3u8",
@@ -802,15 +775,6 @@
       "url": "https://arkhls.wns.live/hls/stream.m3u8",
       "source": "iptv-org-country-ir",
       "tvg_id": "ArkoTV.ir@SD",
-      "language": "",
-      "country": ""
-    },
-    {
-      "name": "Arvan TV",
-      "category": "Local",
-      "url": "https://arvhls.wns.live/hls/stream.m3u8",
-      "source": "iptv-org-country-ir",
-      "tvg_id": "ArvanTV.ir@SD",
       "language": "",
       "country": ""
     },
@@ -851,11 +815,11 @@
       "country": ""
     },
     {
-      "name": "Payam Javan TV (720p) [Not 24/7]",
+      "name": "TM TV (United States) (720p)",
       "category": "General",
-      "url": "https://uni01rtmp.tulix.tv/kensecure/pjtv.stream/playlist.m3u8",
+      "url": "https://hls.tmtv.live/hls/stream.m3u8",
       "source": "iptv-org-country-ir",
-      "tvg_id": "PayamJavanTV.us@SD",
+      "tvg_id": "TMTV.us@SD",
       "language": "",
       "country": ""
     }
