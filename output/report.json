@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-13 18:52 UTC",
-  "total": 90,
+  "generated_at": "2026-12-20 09:56 UTC",
+  "total": 96,
   "by_category": {
     "News": 9,
-    "Entertainment": 16,
-    "Movies": 19,
+    "Entertainment": 17,
+    "Movies": 20,
     "Music": 15,
-    "Sports": 1,
-    "Kids": 1,
-    "Religious": 22,
+    "Sports": 2,
+    "Kids": 2,
+    "Religious": 23,
     "Local": 2,
-    "General": 5
+    "General": 6
   },
   "channels": [
     {
@@ -140,6 +140,24 @@
       "country": ""
     },
     {
+      "name": "IRIB 2 (1082p)",
+      "category": "Entertainment",
+      "url": "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_2/index.m3u8",
+      "source": "iptv-org-country-ir",
+      "tvg_id": "IRIB2.ir@SD",
+      "language": "",
+      "country": ""
+    },
+    {
+      "name": "IRIB 4 (576p)",
+      "category": "Entertainment",
+      "url": "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_4/index.m3u8",
+      "source": "iptv-org-country-ir",
+      "tvg_id": "IRIB4.ir@SD",
+      "language": "",
+      "country": ""
+    },
+    {
       "name": "MBC Persia",
       "category": "Entertainment",
       "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8",
@@ -147,15 +165,6 @@
       "tvg_id": "MBCPersia.ae",
       "language": "",
       "country": "AE"
-    },
-    {
-      "name": "Omid e Iran TV",
-      "category": "Entertainment",
-      "url": "https://oitnhls.wns.live/hls/stream.m3u8",
-      "source": "iptv-org-country-ir",
-      "tvg_id": "OmideIranTV.us@SD",
-      "language": "",
-      "country": ""
     },
     {
       "name": "OXIR TV",
@@ -410,6 +419,15 @@
       "country": ""
     },
     {
+      "name": "Tamasha (1082p)",
+      "category": "Movies",
+      "url": "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_tamasha/index.m3u8",
+      "source": "iptv-org-country-ir",
+      "tvg_id": "Tamasha.ir@SD",
+      "language": "",
+      "country": ""
+    },
+    {
       "name": "4 Music",
       "category": "Music",
       "url": "https://musichls.persiana.live/hls/stream.m3u8",
@@ -545,11 +563,29 @@
       "country": ""
     },
     {
+      "name": "IRIB 3 (1082p)",
+      "category": "Sports",
+      "url": "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_3/index.m3u8",
+      "source": "iptv-org-country-ir",
+      "tvg_id": "IRIB3.ir@SD",
+      "language": "",
+      "country": ""
+    },
+    {
       "name": "Persiana Fight",
       "category": "Sports",
       "url": "https://fighthls.persiana.live/hls/stream.m3u8",
       "source": "iptv-org-country-ir",
       "tvg_id": "PersianaFight.fr@HD",
+      "language": "",
+      "country": ""
+    },
+    {
+      "name": "IRIB Omid (1082p)",
+      "category": "Kids",
+      "url": "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_omid/index.m3u8",
+      "source": "iptv-org-country-ir",
+      "tvg_id": "IRIBOmid.ir@SD",
       "language": "",
       "country": ""
     },
@@ -734,6 +770,15 @@
       "country": ""
     },
     {
+      "name": "RasoulallahTv (1080p)",
+      "category": "Religious",
+      "url": "https://avr.host247.net/live/rasoulallahtv/playlist.m3u8",
+      "source": "iptv-org-country-ir",
+      "tvg_id": "RasoulallahTv.ir@HD",
+      "language": "",
+      "country": ""
+    },
+    {
       "name": "Sat 7 Pars",
       "category": "Religious",
       "url": "https://sat7phls.wns.live/hls/stream.m3u8",
@@ -811,6 +856,15 @@
       "url": "https://mtchls.wns.live/hls/stream.m3u8",
       "source": "iptv-org-language-fas",
       "tvg_id": "MTC.us@SD",
+      "language": "",
+      "country": ""
+    },
+    {
+      "name": "Payam Javan TV (720p) [Not 24/7]",
+      "category": "General",
+      "url": "https://uni01rtmp.tulix.tv/kensecure/pjtv.stream/playlist.m3u8",
+      "source": "iptv-org-country-ir",
+      "tvg_id": "PayamJavanTV.us@SD",
       "language": "",
       "country": ""
     },
