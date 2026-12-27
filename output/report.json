@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-20 09:56 UTC",
-  "total": 96,
+  "generated_at": "2026-12-27 10:58 UTC",
+  "total": 104,
   "by_category": {
     "News": 9,
-    "Entertainment": 17,
+    "Entertainment": 19,
     "Movies": 20,
     "Music": 15,
     "Sports": 2,
     "Kids": 2,
-    "Religious": 23,
+    "Religious": 26,
     "Local": 2,
-    "General": 6
+    "General": 9
   },
   "channels": [
     {
@@ -113,7 +113,7 @@
       "country": ""
     },
     {
-      "name": "AVA Family",
+      "name": "AVA Family (1080p)",
       "category": "Entertainment",
       "url": "https://familyhls.avatv.live/hls/stream.m3u8",
       "source": "iptv-org-language-fas",
@@ -142,7 +142,7 @@
     {
       "name": "IRIB 2 (1082p)",
       "category": "Entertainment",
-      "url": "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_2/index.m3u8",
+      "url": "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_2/index.m3u8",
       "source": "iptv-org-country-ir",
       "tvg_id": "IRIB2.ir@SD",
       "language": "",
@@ -151,7 +151,7 @@
     {
       "name": "IRIB 4 (576p)",
       "category": "Entertainment",
-      "url": "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_4/index.m3u8",
+      "url": "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_4/index.m3u8",
       "source": "iptv-org-country-ir",
       "tvg_id": "IRIB4.ir@SD",
       "language": "",
@@ -165,6 +165,15 @@
       "tvg_id": "MBCPersia.ae",
       "language": "",
       "country": "AE"
+    },
+    {
+      "name": "Omid e Iran TV",
+      "category": "Entertainment",
+      "url": "https://oitnhls.wns.live/hls/stream.m3u8",
+      "source": "iptv-org-country-ir",
+      "tvg_id": "OmideIranTV.us@SD",
+      "language": "",
+      "country": ""
     },
     {
       "name": "OXIR TV",
@@ -244,6 +253,15 @@
       "url": "https://itnhls.wns.live/hls/stream.m3u8",
       "source": "iptv-org-country-ir",
       "tvg_id": "TVITN.ir@SD",
+      "language": "",
+      "country": ""
+    },
+    {
+      "name": "YourTime TV (1080p)",
+      "category": "Entertainment",
+      "url": "https://live.yourtime.tv/hls/stream.m3u8",
+      "source": "iptv-org-country-ir",
+      "tvg_id": "YourTimeTV.ir@SD",
       "language": "",
       "country": ""
     },
@@ -421,7 +439,7 @@
     {
       "name": "Tamasha (1082p)",
       "category": "Movies",
-      "url": "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_tamasha/index.m3u8",
+      "url": "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_tamasha/index.m3u8",
       "source": "iptv-org-country-ir",
       "tvg_id": "Tamasha.ir@SD",
       "language": "",
@@ -527,7 +545,7 @@
       "country": ""
     },
     {
-      "name": "PMC",
+      "name": "PMC (1080p)",
       "category": "Music",
       "url": "https://pmchls.wns.live/hls/stream.m3u8",
       "source": "iptv-org-language-fas",
@@ -565,7 +583,7 @@
     {
       "name": "IRIB 3 (1082p)",
       "category": "Sports",
-      "url": "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_3/index.m3u8",
+      "url": "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_3/index.m3u8",
       "source": "iptv-org-country-ir",
       "tvg_id": "IRIB3.ir@SD",
       "language": "",
@@ -583,7 +601,7 @@
     {
       "name": "IRIB Omid (1082p)",
       "category": "Kids",
-      "url": "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_omid/index.m3u8",
+      "url": "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_omid/index.m3u8",
       "source": "iptv-org-country-ir",
       "tvg_id": "IRIBOmid.ir@SD",
       "language": "",
@@ -707,11 +725,29 @@
       "country": ""
     },
     {
+      "name": "IMAMHUSSEINTV1 (1080p)",
+      "category": "Religious",
+      "url": "http://fa.imamhossaintv.com/live/ih1.m3u8",
+      "source": "iptv-org-country-ir",
+      "tvg_id": "IMAMHUSSEINTV1.ir@HD",
+      "language": "",
+      "country": ""
+    },
+    {
       "name": "Iran Jewish TV (720p)",
       "category": "Religious",
       "url": "http://iran620.com:1935/live/IranJewishTv/playlist.m3u8",
       "source": "iptv-org-country-ir",
       "tvg_id": "IranJewishTV.ir@SD",
+      "language": "",
+      "country": ""
+    },
+    {
+      "name": "Kalemeh TV",
+      "category": "Religious",
+      "url": "https://klmhls.wns.live/hls/stream.m3u8",
+      "source": "iptv-org-country-ir",
+      "tvg_id": "KalemehTV.uk@SD",
       "language": "",
       "country": ""
     },
@@ -806,6 +842,15 @@
       "country": ""
     },
     {
+      "name": "WiseHumanTv (1080p)",
+      "category": "Religious",
+      "url": "https://avr.host247.net/live/WiseHumanTv/playlist.m3u8",
+      "source": "iptv-org-country-ir",
+      "tvg_id": "WiseHumanTv.ir@HD",
+      "language": "",
+      "country": ""
+    },
+    {
       "name": "Arax TV",
       "category": "Local",
       "url": "https://araxhls.wns.live/hls/stream.m3u8",
@@ -829,6 +874,15 @@
       "url": "https://clshls.wns.live/hls/stream.m3u8",
       "source": "iptv-org-country-ir",
       "tvg_id": "ClassicTV.ir@SD",
+      "language": "",
+      "country": ""
+    },
+    {
+      "name": "Dej TV",
+      "category": "General",
+      "url": "https://rdejhls.wns.live/hls/stream.m3u8",
+      "source": "iptv-org-country-ir",
+      "tvg_id": "DejTV.ir@SD",
       "language": "",
       "country": ""
     },
@@ -869,11 +923,29 @@
       "country": ""
     },
     {
+      "name": "Setareh TV",
+      "category": "General",
+      "url": "https://setarehhls.wns.live/hls/stream.m3u8",
+      "source": "iptv-org-country-ir",
+      "tvg_id": "SetarehTV.uk@SD",
+      "language": "",
+      "country": ""
+    },
+    {
       "name": "TM TV (United States) (720p)",
       "category": "General",
       "url": "https://hls.tmtv.live/hls/stream.m3u8",
       "source": "iptv-org-country-ir",
       "tvg_id": "TMTV.us@SD",
+      "language": "",
+      "country": ""
+    },
+    {
+      "name": "Zed TV",
+      "category": "General",
+      "url": "https://zedhls.wns.live/hls/stream.m3u8",
+      "source": "iptv-org-country-ir",
+      "tvg_id": "ZedTV.ir@SD",
       "language": "",
       "country": ""
     }
